@@ -136,7 +136,7 @@ A machine learning project focused on predicting shipment delays and classifying
 <p align="center">
   <a href="https://www.linkedin.com/in/rajatsharma91/">LinkedIn</a>
   &nbsp; • &nbsp;
-  <a href="https://rajat91portfolio.netlify.app/">Portfolio</a>
+  <a href="https://portfoliorajat91.vercel.app/">Portfolio</a>
   &nbsp; • &nbsp;
   <a href="https://leetcode.com/u/Rajat_91/">LeetCode</a>
   &nbsp; • &nbsp;
