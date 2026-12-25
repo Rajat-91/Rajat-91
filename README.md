@@ -227,12 +227,6 @@ Pen    3    60</pre>
 
 <p><b>04　Now</b><br>I’m studying ML more deeply, practicing DSA and connecting those ideas to the applications I build.</p>
 
-<details><summary><b>✦　Dimension 07　/　Beyond the keyboard</b></summary>
-
-<p>Away from the keyboard, I enjoy badminton. My creative side also shows up in <a href="https://rajat-decoded.vercel.app/">Rajat Decoded</a>. Try Advanced Decode Mode for another way to explore my work.</p>
-
-</details>
-
 <a name="contact"></a>
 
 <h2>Connect</h2>
