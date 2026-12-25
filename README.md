@@ -1,8 +1,8 @@
 <a name="start"></a>
 
-<a href="#map"><img src="assets/r91/hero.svg" width="100%" alt="The Multiverse of Rajat Sharma. Explore six dimensions."></a>
+<a href="#map"><img src="assets/r91/hero.svg" width="100%" alt="Rajat Sharma · Enter the multiverse"></a>
 
-<p align="center"><a href="#recruiter">Recruiter mode</a>　·　<a href="#map">Explore</a>　·　<a href="#activity">Activity</a>　·　<a href="#journey">Journey</a>　·　<a href="#contact">Connect</a></p>
+<p align="center"><a href="#recruiter"><img src="assets/r91/go-recruit.svg" width="19%" alt="Recruiter"></a> <a href="#map"><img src="assets/r91/go-map.svg" width="19%" alt="Portals"></a> <a href="#activity"><img src="assets/r91/go-activity.svg" width="19%" alt="Activity"></a> <a href="#journey"><img src="assets/r91/go-journey.svg" width="19%" alt="Journey"></a> <a href="#contact"><img src="assets/r91/go-contact.svg" width="19%" alt="Connect"></a></p>
 
 <p>I study computer science at <b>Thapar Institute of Engineering &amp; Technology</b>. I’ve built tools that turn photos into editable documents, check people into events and classify cell images.</p>
 
@@ -10,37 +10,41 @@
 
 <h2>Choose a dimension</h2>
 
-<p>Choose a portal, then open the diagram inside to see how the project works.</p>
+<p align="center"><a href="#ai"><img src="assets/r91/ai.svg" width="32%" alt="AI Engineer"></a> <a href="#web"><img src="assets/r91/web.svg" width="32%" alt="Full-Stack Developer"></a> <a href="#cyber"><img src="assets/r91/cyber.svg" width="32%" alt="Cyber Explorer"></a></p>
 
-<table><tr><td width="33%"><a href="#ai"><img src="assets/r91/ai.svg" width="100%" alt="AI Engineer"></a></td><td width="33%"><a href="#web"><img src="assets/r91/web.svg" width="100%" alt="Full-Stack Developer"></a></td><td width="33%"><a href="#cyber"><img src="assets/r91/cyber.svg" width="100%" alt="Cyber Explorer"></a></td></tr><tr><td width="33%"><a href="#dsa"><img src="assets/r91/dsa.svg" width="100%" alt="Problem Solver"></a></td><td width="33%"><a href="#cloud"><img src="assets/r91/cloud.svg" width="100%" alt="Cloud Architect"></a></td><td width="33%"><a href="#build"><img src="assets/r91/build.svg" width="100%" alt="Innovator"></a></td></tr></table>
-
-<p align="center"><a href="#ai">AI</a>　·　<a href="#web">Web</a>　·　<a href="#cyber">Cyber</a>　·　<a href="#dsa">DSA</a>　·　<a href="#cloud">Cloud</a>　·　<a href="#build">OCR</a></p>
+<p align="center"><a href="#dsa"><img src="assets/r91/dsa.svg" width="32%" alt="Problem Solver"></a> <a href="#cloud"><img src="assets/r91/cloud.svg" width="32%" alt="Cloud Architect"></a> <a href="#build"><img src="assets/r91/build.svg" width="32%" alt="Innovator"></a></p>
 
 <a name="recruiter"></a>
 
-<h2>Recruiter mode</h2>
+<img src="assets/r91/summary.svg" width="100%" alt="B.Tech · Computer Science Engineering at Thapar Institute of Engineering &amp; Technology · CGPA 9.04 through Semester IV · 235+ LeetCode problems solved">
 
-<img src="assets/r91/summary.svg" width="100%" alt="9.04 CGPA through Semester IV • 235+ LeetCode problems solved">
+<p align="center"><a href="assets/r91/Rajat-Sharma.pdf"><img src="assets/r91/go-resume.svg" width="32%" alt="Résumé PDF"></a> <a href="https://www.linkedin.com/in/rajatsharma91/"><img src="assets/r91/go-in.svg" width="32%" alt="LinkedIn"></a> <a href="https://rajat-decoded.vercel.app/"><img src="assets/r91/go-site.svg" width="32%" alt="Rajat Decoded"></a></p>
 
-<p><b>B.Tech · Computer Science Engineering</b><br>Thapar Institute of Engineering &amp; Technology</p>
+<h3>Tools I use</h3>
 
-<p><b>Languages</b>　C++ · Python · JavaScript · TypeScript · Java<br><b>Web</b>　React · NestJS · FastAPI · PostgreSQL<br><b>ML</b>　TensorFlow · Keras · scikit-learn · pandas · NumPy<br><b>Infrastructure</b>　AWS · Git · GitHub</p>
+<img src="assets/r91/tools.svg" width="100%" alt="C++, Python, Java, JavaScript, TypeScript, React, NestJS, FastAPI, TensorFlow, PostgreSQL, AWS, Git">
 
-<p align="center"><a href="assets/r91/Rajat-Sharma.pdf">Open résumé PDF</a>　·　<a href="https://www.linkedin.com/in/rajatsharma91/">Contact on LinkedIn</a>　·　<a href="https://rajat-decoded.vercel.app/">Visit Rajat Decoded</a></p>
+<details><summary><b>More tools and libraries</b></summary>
+
+<p>I use pandas and NumPy for data preparation, scikit-learn and Keras for modeling, and PaddleOCR and python-docx for document processing.</p>
+
+</details>
 
 <h3>Selected projects</h3>
 
-<table><tr><td><a href="https://github.com/Rajat-91/Malaria-Detection-AI">Malaria-Detection-AI</a></td><td>Compared three image classifiers and inspected predictions with Grad-CAM.</td></tr><tr><td><a href="https://github.com/Rajat-91/EventPulse">EventPulse</a></td><td>Role-based event management with QR check-in and reporting.</td></tr><tr><td><a href="https://github.com/Rajat-91/Img2Word">Img2Word</a></td><td>Turns document photos into editable Word files with layout recognition.</td></tr><tr><td><a href="https://github.com/Rajat-91/CyberPulse">CyberPulse</a></td><td>JavaScript project in my cybersecurity track.</td></tr><tr><td><a href="https://github.com/Rajat-91/AboutDrone">AboutDrone</a></td><td>A Python drone project.</td></tr><tr><td><a href="https://github.com/Rajat-91/Portfolio">Portfolio</a></td><td>My HTML portfolio and an earlier look at my web development work.</td></tr></table>
+<p align="center"><a href="https://github.com/Rajat-91/Malaria-Detection-AI"><img src="assets/r91/repo0.svg" width="49%" alt="Malaria-Detection-AI · Compared three image classifiers and inspected predictions with Grad-CAM."></a> <a href="https://github.com/Rajat-91/EventPulse"><img src="assets/r91/repo1.svg" width="49%" alt="EventPulse · Role-based event management with QR check-in and reporting."></a></p>
+
+<p align="center"><a href="https://github.com/Rajat-91/Img2Word"><img src="assets/r91/repo2.svg" width="49%" alt="Img2Word · Turns document photos into editable Word files with layout recognition."></a> <a href="https://github.com/Rajat-91/CyberPulse"><img src="assets/r91/repo3.svg" width="49%" alt="CyberPulse · JavaScript project in my cybersecurity track."></a></p>
+
+<p align="center"><a href="https://github.com/Rajat-91/AboutDrone"><img src="assets/r91/repo4.svg" width="49%" alt="AboutDrone · A Python drone project."></a> <a href="https://github.com/Rajat-91/Portfolio"><img src="assets/r91/repo5.svg" width="49%" alt="Portfolio · My HTML portfolio and an earlier look at my web development work."></a></p>
 
 <a name="ai"></a>
 
-<img src="assets/r91/d0.svg" width="100%" alt="AI Engineer">
+<img src="assets/r91/d0.svg" width="100%" alt="AI Engineer · CNN  /  MobileNetV2  /  ResNet50">
 
-<h3>Which part of the image influenced the prediction?</h3>
+<h3>What influenced the prediction?</h3>
 
 <p><a href="https://github.com/Rajat-91/Malaria-Detection-AI">Malaria-Detection-AI</a> classifies cell images as parasitized or uninfected. I compared a custom CNN, MobileNetV2 and ResNet50. The project reached <b>96.52% test accuracy</b>.</p>
-
-<p><code>Python · TensorFlow · Keras · Gradio</code></p>
 
 <details><summary><b>Explore the diagram · Computer vision</b></summary>
 
@@ -56,19 +60,15 @@
 
 </details>
 
-<p>Classification gives a label. OCR also has to recover where each word belongs.　<a href="#build">Innovator →</a></p>
-
-<p align="center"><a href="#map">All portals</a>　·　<a href="#web">Next dimension →</a></p>
+<p align="center"><a href="#map"><img src="assets/r91/go-map.svg" width="32%" alt="Portals"></a> <a href="#build"><img src="assets/r91/go-extra0.svg" width="32%" alt="Related →"></a> <a href="#web"><img src="assets/r91/go-next0.svg" width="32%" alt="Next →"></a></p>
 
 <a name="web"></a>
 
-<img src="assets/r91/d1.svg" width="100%" alt="Full-Stack Developer">
+<img src="assets/r91/d1.svg" width="100%" alt="Full-Stack Developer · React  /  TypeScript  /  NestJS">
 
-<h3>One event, four different dashboards</h3>
+<h3>One event, four different views</h3>
 
 <p><a href="https://github.com/Rajat-91/EventPulse">EventPulse</a> gives attendees a ticket, organizers registration reports, volunteers a way to coordinate tasks and scanner staff a QR check-in view.</p>
-
-<p><code>React · TypeScript · NestJS · PostgreSQL</code></p>
 
 <details><summary><b>Explore the diagram · Full-stack development</b></summary>
 
@@ -84,19 +84,15 @@
 
 </details>
 
-<p>What happens when two gates try to admit the same ticket?　<a href="#dsa">Problem Solver →</a></p>
-
-<p align="center"><a href="#map">All portals</a>　·　<a href="#cyber">Next dimension →</a></p>
+<p align="center"><a href="#map"><img src="assets/r91/go-map.svg" width="32%" alt="Portals"></a> <a href="#dsa"><img src="assets/r91/go-extra1.svg" width="32%" alt="Related →"></a> <a href="#cyber"><img src="assets/r91/go-next1.svg" width="32%" alt="Next →"></a></p>
 
 <a name="cyber"></a>
 
-<img src="assets/r91/d2.svg" width="100%" alt="Cyber Explorer">
+<img src="assets/r91/d2.svg" width="100%" alt="Cyber Explorer · Log analysis  /  AWS  /  Python">
 
-<h3>How would I spot a burst of failed logins?</h3>
+<h3>What counts as a suspicious login?</h3>
 
 <p><a href="https://github.com/Rajat-91/CyberPulse">CyberPulse</a> is my JavaScript security project. A related design I’m exploring is a cloud pipeline that groups repeated failures into useful alerts.</p>
-
-<p><code>JavaScript · AWS · Python</code></p>
 
 <details><summary><b>Explore the diagram · Cloud security</b></summary>
 
@@ -106,19 +102,15 @@
 
 </details>
 
-<p>The queue raises a second question. How should a worker handle a repeated message?　<a href="#cloud">Cloud Architect →</a></p>
-
-<p align="center"><a href="#map">All portals</a>　·　<a href="#dsa">Next dimension →</a></p>
+<p align="center"><a href="#map"><img src="assets/r91/go-map.svg" width="32%" alt="Portals"></a> <a href="#cloud"><img src="assets/r91/go-extra2.svg" width="32%" alt="Related →"></a> <a href="#dsa"><img src="assets/r91/go-next2.svg" width="32%" alt="Next →"></a></p>
 
 <a name="dsa"></a>
 
-<img src="assets/r91/d3.svg" width="100%" alt="Problem Solver">
+<img src="assets/r91/d3.svg" width="100%" alt="Problem Solver · C++  /  Hash sets  /  Concurrency">
 
-<h3>What if two gates scan one ticket?</h3>
+<h3>One ticket, two scanners</h3>
 
 <p>I practice algorithms in C++ on <a href="https://leetcode.com/u/Rajat_91/">LeetCode</a> and have solved <b>235+ problems</b>. One useful exercise comes from EventPulse.</p>
-
-<p><code>C++ · Hash sets · Concurrency</code></p>
 
 <details><summary><b>Explore the diagram · C++ and DSA</b></summary>
 
@@ -137,19 +129,15 @@ WHERE id = 'R91' AND used = FALSE</pre>
 
 </details>
 
-<p>See the event workflow behind this example.　<a href="#web">Full-Stack Developer →</a></p>
-
-<p align="center"><a href="#map">All portals</a>　·　<a href="#cloud">Next dimension →</a></p>
+<p align="center"><a href="#map"><img src="assets/r91/go-map.svg" width="32%" alt="Portals"></a> <a href="#web"><img src="assets/r91/go-extra3.svg" width="32%" alt="Related →"></a> <a href="#cloud"><img src="assets/r91/go-next3.svg" width="32%" alt="Next →"></a></p>
 
 <a name="cloud"></a>
 
-<img src="assets/r91/d4.svg" width="100%" alt="Cloud Architect">
+<img src="assets/r91/d4.svg" width="100%" alt="Cloud Architect · Java  /  Raft  /  AWS">
 
-<h3>How do several machines agree?</h3>
+<h3>How do machines elect a leader?</h3>
 
 <p>I study leader election and heartbeats through <a href="https://github.com/Rajat-91/RaftLite">RaftLite</a> and <a href="https://github.com/Rajat-91/RaftLab">RaftLab</a>. My cloud coursework also covers compute, storage and monitoring on AWS.</p>
-
-<p><code>Java · EC2 · S3 · Lambda · CloudWatch</code></p>
 
 <details><summary><b>Explore the diagram · Distributed systems</b></summary>
 
@@ -159,19 +147,15 @@ WHERE id = 'R91' AND used = FALSE</pre>
 
 </details>
 
-<p>Monitoring matters when a machine goes quiet. The same applies to a log pipeline.　<a href="#cyber">Cyber Explorer →</a></p>
-
-<p align="center"><a href="#map">All portals</a>　·　<a href="#build">Next dimension →</a></p>
+<p align="center"><a href="#map"><img src="assets/r91/go-map.svg" width="32%" alt="Portals"></a> <a href="#cyber"><img src="assets/r91/go-extra4.svg" width="32%" alt="Related →"></a> <a href="#build"><img src="assets/r91/go-next4.svg" width="32%" alt="Next →"></a></p>
 
 <a name="build"></a>
 
-<img src="assets/r91/d5.svg" width="100%" alt="Innovator">
+<img src="assets/r91/d5.svg" width="100%" alt="Innovator · FastAPI  /  PaddleOCR  /  python-docx">
 
-<h3>When the digits are right and the invoice is wrong</h3>
+<h3>When OCR gets the digits right</h3>
 
-<p><a href="https://github.com/Rajat-91/Img2Word">Img2Word</a> turns photographed documents into editable Word files. OCR can read a total perfectly and still put it under “Tax”.</p>
-
-<p><code>React · FastAPI · PaddleOCR · python-docx</code></p>
+<p><a href="https://github.com/Rajat-91/Img2Word">Img2Word</a> turns photographed documents into editable Word files. OCR can read a total perfectly and still put it under “Tax”. The challenge is keeping each amount in the right column.</p>
 
 <details><summary><b>Explore the diagram · Document AI</b></summary>
 
@@ -193,9 +177,7 @@ Pen    3    60</pre>
 
 </details>
 
-<p>What changes when an image needs a single label instead of a layout?　<a href="#ai">AI Engineer →</a></p>
-
-<p align="center"><a href="#map">All portals</a>　·　<a href="#ai">Next dimension →</a></p>
+<p align="center"><a href="#map"><img src="assets/r91/go-map.svg" width="32%" alt="Portals"></a> <a href="#ai"><img src="assets/r91/go-next5.svg" width="32%" alt="Next →"></a> <a href="#activity"><img src="assets/r91/go-act.svg" width="32%" alt="Activity"></a></p>
 
 <a name="activity"></a>
 
@@ -219,13 +201,7 @@ Pen    3    60</pre>
 
 <h2>My engineering journey</h2>
 
-<p><b>01　Web pages</b><br>I started with HTML, CSS and JavaScript. <a href="https://github.com/Rajat-91/Portfolio">Portfolio</a> captures that stage.</p>
-
-<p><b>02　Applications</b><br>EventPulse took me from building screens to thinking about roles, APIs and shared data.</p>
-
-<p><b>03　Computer vision</b><br>Cell classification taught me to inspect predictions. Img2Word made me care about the position of every word.</p>
-
-<p><b>04　Now</b><br>I’m studying ML more deeply, practicing DSA and connecting those ideas to the applications I build.</p>
+<img src="assets/r91/timeline.svg" width="100%" alt="HTML and CSS → EventPulse → computer vision → ML and algorithms in C++">
 
 <details><summary><b>✦　Dimension 07　/　Beyond the keyboard</b></summary>
 
@@ -237,8 +213,8 @@ Pen    3    60</pre>
 
 <h2>Connect</h2>
 
-<p align="center"><a href="https://www.linkedin.com/in/rajatsharma91/">LinkedIn</a>　·　<a href="https://leetcode.com/u/Rajat_91/">LeetCode</a>　·　<a href="https://rajat-decoded.vercel.app/">Rajat Decoded</a>　·　<a href="https://portfoliorajat91.vercel.app/">Portfolio</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/rajatsharma91/"><img src="assets/r91/go-in.svg" width="24%" alt="LinkedIn"></a> <a href="https://leetcode.com/u/Rajat_91/"><img src="assets/r91/go-lc.svg" width="24%" alt="LeetCode"></a> <a href="https://rajat-decoded.vercel.app/"><img src="assets/r91/go-site.svg" width="24%" alt="Rajat Decoded"></a> <a href="https://portfoliorajat91.vercel.app/"><img src="assets/r91/go-portfolio.svg" width="24%" alt="Portfolio"></a></p>
 
 <a href="https://rajat-decoded.vercel.app/"><img src="assets/r91/end.svg" width="100%" alt="Visit Rajat Decoded"></a>
 
-<p align="center"><a href="#start">Back to the entrance ↑</a></p>
+<p align="center"><a href="#start">↑ Back to the entrance</a></p>
