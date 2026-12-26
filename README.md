@@ -163,9 +163,15 @@ Pen    3    60</pre>
 
 <!-- R91:BEGIN -->
 
-<p>I’m exploring document layout recognition, full-stack development and C++ problem solving.</p>
+<img src="assets/r91/activity.svg" width="100%" alt="Last 91 days of GitHub contributions">
 
-<p align="center"><a href="https://github.com/Rajat-91?tab=repositories&amp;sort=updated">Recently updated repositories</a>　·　<a href="https://github.com/Rajat-91?tab=overview">Contributions</a>　·　<a href="https://leetcode.com/u/Rajat_91/">LeetCode progress</a></p>
+<p><b>12</b> public repositories · <b>0</b> followers · <b>176</b> contributions in the past year · <b>1</b> day streak within that year</p>
+
+<p><b>Recent pushes</b>　<a href="https://github.com/Rajat-91/Rajat_Decoded">Rajat_Decoded</a> · <a href="https://github.com/Rajat-91/RaftLab">RaftLab</a> · <a href="https://github.com/Rajat-91/CyberPulse">CyberPulse</a> · <a href="https://github.com/Rajat-91/AboutDrone">AboutDrone</a></p>
+
+<p><b>Primary languages by public non-fork repo count</b>　TypeScript (1) · JavaScript (1) · Java (1) · HTML (1) · CSS (1)</p>
+
+<p><b>Recent commits from default branches</b><br>2026-12-23　<a href="https://github.com/Rajat-91/Rajat_Decoded/commit/a10ce38a1e535115e0f43aab3b15492efbd793b2">Rajat_Decoded</a>　<code>a10ce38</code><br>2026-12-23　<a href="https://github.com/Rajat-91/Rajat_Decoded/commit/9fcfaed49ad529b65606592a98448589973757a1">Rajat_Decoded</a>　<code>9fcfaed</code><br>2026-12-23　<a href="https://github.com/Rajat-91/Rajat_Decoded/commit/99a842e9d0ad1dcab27b7a76ecc99c12b5f32ad0">Rajat_Decoded</a>　<code>99a842e</code></p>
 
 <!-- R91:END -->
 
