@@ -165,7 +165,7 @@ Pen    3    60</pre>
 
 <img src="assets/r91/activity.svg" width="100%" alt="Last 91 days of GitHub contributions">
 
-<p><b>12</b> public repositories · <b>0</b> followers · <b>176</b> contributions in the past year · <b>1</b> day streak within that year</p>
+<p><b>12</b> public repositories · <b>0</b> followers · <b>176</b> contributions in the past year · <b>0</b> day streak within that year</p>
 
 <p><b>Recent pushes</b>　<a href="https://github.com/Rajat-91/Rajat_Decoded">Rajat_Decoded</a> · <a href="https://github.com/Rajat-91/RaftLab">RaftLab</a> · <a href="https://github.com/Rajat-91/CyberPulse">CyberPulse</a> · <a href="https://github.com/Rajat-91/AboutDrone">AboutDrone</a></p>
 
